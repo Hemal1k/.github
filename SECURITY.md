@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Only the latest release of each project gets fixes – please update first: HeMiDock updates itself, or download the
+Only the latest release of each project gets fixes – please update first: Rust Dock updates itself, or download the
 latest release from the Releases page of the project.
 
 ## Reporting a vulnerability
