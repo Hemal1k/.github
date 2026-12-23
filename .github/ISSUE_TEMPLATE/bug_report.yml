@@ -18,8 +18,8 @@ body:
     attributes:
       label: Installed from
       options:
-        - The installer (Setup.exe)
-        - The portable zip
+        - Microsoft Store or Chrome Web Store
+        - A download from GitHub
         - Built from the source
     validations:
       required: true
