@@ -2,9 +2,9 @@
 
 ## Supported versions
 
-Only the latest release of each project gets fixes – please update first: Rust Dock comes from the Microsoft
-Store and Lights Down from the Chrome Web Store, which update them; for Rapture Foxtrot download the latest release from
-its Releases page.
+Only the latest release of each project gets fixes – please update first: the Microsoft Store updates its edition of Rust
+Dock and the Chrome Web Store updates Lights Down; Rust Dock from GitHub updates itself; for Rapture Foxtrot download the
+latest release from its Releases page.
 
 ## Reporting a vulnerability
 
@@ -13,4 +13,5 @@ Please do **not** open a public issue. Report it privately on GitHub: the **Secu
 credited in the release notes if you wish.
 
 The downloads on GitHub are built from the public source by GitHub Actions; each release lists the checksums of its
-files in SHA256SUMS.txt. They are not code-signed. The Microsoft Store signs Rust Dock.
+files in SHA256SUMS.txt. They are not code-signed. The edition of Rust Dock in the Microsoft
+Store is signed by Microsoft.
